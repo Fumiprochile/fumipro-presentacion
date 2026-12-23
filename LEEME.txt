@@ -1,0 +1,18 @@
+PUBLICACIÓN EN GITHUB PAGES — FUMIPRO CHILE
+
+Repositorio: fumiprochile/fumipro-presentacion
+Rama: main | Carpeta: raíz
+
+Sube/reemplaza estos archivos en la raíz del repositorio:
+- index.html (reemplaza el actual)
+- indicaciones-fumigacion.html (archivo nuevo)
+- folleto-indicaciones-fumigacion.png (archivo nuevo)
+- QR_INDICACIONES_FUMIPRO.png (archivo nuevo)
+
+La página de indicaciones será:
+https://fumiprochile.cl/indicaciones-fumigacion.html
+
+El QR incluido abre directamente esa página. El QR anterior que esté impreso
+no cambia por sí solo: si no es dinámico, habrá que reemplazarlo por este nuevo.
+Antes de publicar, verifica los tiempos de reingreso con la etiqueta del producto
+y el protocolo técnico aplicable al tratamiento específico.
